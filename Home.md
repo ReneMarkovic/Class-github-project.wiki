@@ -11,4 +11,15 @@ Model je večplaste in zajema socialne interakcije v družbi, širjenje epidemij
 
 # Analiza
 
+## Analiza 1
+
+## Analiza 2
+
+## Analiza 3
+
 # Vizualizacija
+## Slika 1
+
+## Slika 2
+
+## Slika 3
