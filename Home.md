@@ -10,7 +10,25 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
 
 # Širjenje javnega mnenja
 
-# Analiza
+    Simulacija širjenja dveh konkurenčnih informacij javnega mnenja v kompleksni mreži.
+
+    Model se oblikuje po vzoru na [članek](https://www.scirp.org/html/17-7401032_23016.htm)
+    
+    Kaj želimo storiti?
+    Želja je narediti model kompleksne mreže ki bi lahko simuliral razvoj javnega mnenja glede cepljenja proti bolezni.
+    
+    Kako narediti?
+    Z uporabo kompleksne mreže bi lahko razvili mnenje v primeru interakcije vozlišč.
+
+    Vsakem vozlišču se dodeli vrednost, ki prihaja naključno. Nekateri bi bli za, nekateri pa proti.
+    V primeru njihove interakcije bi sledili oblikovanju mnenj posamneznih vozlišč in nato skupine.
+
+    Analiza bi temeljila na več različnih skupina podatkov.
+    -Starosne skupine,
+    -Stopnja izobrazbe,
+    -Količina informacij o temi.
+
+# Analiza:
 
 ## Analiza 1
 
