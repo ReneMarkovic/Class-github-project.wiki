@@ -180,7 +180,9 @@ Spreminjanje števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdrav
 Animacija spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. 
 
 ## Slika 5
-Porazdelitev števila povezav. x os prikazuje število povezav, y os pa število vozlov, ki jim pripada določeno število povezav.
+Porazdelitev števila povezav. 
+- x os: število povezav
+- y os: število vozlov, ki jim pripada določeno število povezav
 
 ## Slika 6
 Agregacija podatkov. Po več ponovitvah izris povprečnega spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa ter izris območja, znotraj katerega se nahajajo omenjene vrednosti z 95% zagotovostjo.
