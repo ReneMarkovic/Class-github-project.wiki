@@ -177,7 +177,7 @@ Prikaz deleža vozlov, ki so za cepljenje, proti cepljenju in prikaz deleža voz
 Spreminjanje števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. 
 
 ## Slika 4
-Animacija spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. 
+Animacija spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. Potrebna je knjižica matplotlib.animation, od koder vključimo funkciji FuncAnimation in PillowWriter.
 
 ## Slika 5
 Porazdelitev števila povezav. 
