@@ -8,6 +8,30 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
 
 # SEIR model
 
+V programu uporabimo knjižnice seirsplus (https://github.com/ryansmcgee/seirsplus). Uporabimo model SEIRSNetworkModel pri katerem upoštevamo samo parametre S,E,I in R in en dodaten parameter, ki velja za cepljene osebke. Ker ima model že določene vrednosti vozlišč za njihova stanja se uporabi za cepljene vrednost 5, ki v modelu označuje umrle. Ker v našem modelu nihče ne umre uporabimo to vrednost da izločimo vozle iz obravnave. Podatke za cepljene pridobimo od public_opinion. Iz teh podatkov določimo začetno število cepljenih. V vsaki iteraciji obstaja tudi majhna možnost (1%) da se dovzetna oseba cepi (S->F).
+Vrednosti vozlov so:
+S - 1 (dovzetni)
+E - 2 (izpostavljen)
+I - 3 (okužen)
+R - 4 (ozdravel)
+F - 5 (cepljen)
+model:
+S--beta--->E--sigma--->I--gamma--->R
+S--cepljeni--->F
+
+Kličemo funkcijo:
+SEIR(G,ponovitev,tmaxit,beta,sigma,gamma,initE,N,tip,dt)
+G - uvožena mreža
+ponovitev - število različnih zagonov modela
+tmaxit - število iteracij
+beta - prenosljivost
+sigma - stopnja napredovanja do nalezljivosti
+gamma - stopnja okrevanja
+initE - število začetnih izpostavljenih
+N - število osebkov
+tip - tip mreže
+dt - čas ene iteracije v dnevih (1 = 24 h, 0.5 = 12 h)
+
 # Širjenje javnega mnenja
 
     Simulacija širjenja dveh konkurenčnih informacij javnega mnenja v kompleksni mreži.
