@@ -82,12 +82,54 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
          - d[0,1,2...N]["Infected"]["ep_length"]["freq"]
             - -> array x osi frequency count za array
             - -> array y osi frequency count za array
-
-## Analiza 1
-
-## Analiza 2
-
-## Analiza 3
+   - d[0,1,2...N]["Network"]
+      - d[0,1,2...N]["Network"]["type"]
+         - -> tip mreže (SW, SF, ...)
+      - d[0,1,2...N]["Network"]["clustering"]
+         - -> koeficient gručavosti mreže
+      - d[0,1,2...N]["Network"]["path"]
+         - -> dolžina povprečne najkrajše poti mreže
+      - d[0,1,2...N]["Network"]["modularity"]
+         - -> modularnost mreže
+      - d[0,1,2...N]["Network"]["degree_dist"]
+         - -> lista x osi frequency count za degree mreže
+         - -> lista y osi frequency count za degree mreže
+      - d[0,1,2...N]["Network"]["opinions"]
+         - -> delež vozlov za cepljenje
+         - -> delež vozlov proti cepljenju
+         - -> delež neodločenih vozlov
+   - d[0,1,2...N]["Parameters"]
+      - d[0,1,2...N]["Parameters"]["beta"]
+         - -> beta
+      - d[0,1,2...N]["Parameters"]["sigma"]
+         - -> sigma
+      - d[0,1,2...N]["Parameters"]["gamma"]
+         - -> gamma
+      - d[0,1,2...N]["Parameters"]["initE"]
+         - -> začetno število E
+      - d[0,1,2...N]["Parameters"]["N"]
+         - -> število oseb
+#### dataframe (df) layout:
+   - df["Folder"]
+      - -> stolpec z vrednostmi 0 do N (odvisno od števila različnih simulacij), podatki za simulacijo 0 so v d[0]
+   - df["Type"]
+      - -> stolpec z tipi mrež
+   - df["Beta"]
+      - -> stolpec z vrednostmi beta
+   - df["Sigma"]
+      - -> stolpec z vrednostmi sigma
+   - df["Gamma"]
+      - -> stolpec z vrednostmi gamma
+   - df["InitE"]
+      - -> stolpec z vrednostmi začetnega števila E
+   - df["N"]
+      - -> stolpec z vrednostmi števila vozlov
+   - df["For"]
+      - -> stolpec z vrednostmi deleža vozlov za cepljenje
+   - df["Against"]
+      - -> stolpec z vrednostmi deleža vozlov proti cepljenju
+   - df["Undecided"]
+      - -> stolpec z vrednostmi deleža neodločenih vozlov
 
 # Vizualizacija
 ## Slika 1
