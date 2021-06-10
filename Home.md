@@ -51,6 +51,8 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
       - d[0,1,2...N]["avg_SEIR"]["I_cum"]
          - -> array povprečnih kumulativnih vrednosti I
          - -> array standardnih deviacij za kumulativne vrednosti I
+      - d[0,1,2...N]["avg_SEIR"]["Time"]
+         - -> array dni
    - d[0,1,2...N]["Infected"]
       - d[0,1,2...N]["Infected"]["max_I"]
          - d[0,1,2...N]["Infected"]["max_I"]["values"]
@@ -98,6 +100,7 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
          - -> delež vozlov za cepljenje
          - -> delež vozlov proti cepljenju
          - -> delež neodločenih vozlov
+         - -> lista z mnenji vozlov (0 -> za, 1 -> neodločen, 2 -> proti)
    - d[0,1,2...N]["Parameters"]
       - d[0,1,2...N]["Parameters"]["beta"]
          - -> beta
@@ -111,7 +114,7 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
          - -> število oseb
 #### dataframe (df) layout:
    - df["Folder"]
-      - -> stolpec z vrednostmi 0 do N (odvisno od števila različnih simulacij), podatki za simulacijo 0 so v d[0]
+      - -> stolpec z vrednostmi 0 do N - 1 (odvisno od števila različnih simulacij N, števila folderjev v SEIR_results), podatki za simulacijo 0 so v d[0] ...
    - df["Type"]
       - -> stolpec z tipi mrež
    - df["Beta"]
