@@ -28,11 +28,11 @@ V modelu ustvarimo mreže z različnimi topologijami in jih med seboj primerjamo
     -Stopnja izobrazbe,
     -Količina informacij o temi.
 
-## # Analiza:
-# funkcija full_analysis vrne:
+# Analiza:
+### funkcija full_analysis vrne:
    - -> dictionary
    - -> dataframe
-# dictionary (d) layout:
+#### dictionary (d) layout:
    - d[0,1,2...N]
       - -> rezultati analize za posamezno simulacijo(če imamo več simulacij z različnimi parametri), 
    - d[0,1,2...N]["avg_SEIR"]
