@@ -185,4 +185,4 @@ Porazdelitev števila povezav.
 - y os: število vozlov, ki jim pripada določeno število povezav
 
 ## Slika 6
-Agregacija podatkov. Po več ponovitvah izris povprečnega spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa ter izris območja, znotraj katerega se nahajajo omenjene vrednosti z 95% zagotovostjo.
+Agregacija podatkov. Po več ponovitvah izris povprečnega spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od števila iteracij ter izris območja, znotraj katerega se nahajajo omenjene vrednosti z 95% zagotovostjo.
