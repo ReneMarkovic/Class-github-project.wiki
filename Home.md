@@ -165,7 +165,22 @@ SEIR(G,ponovitev,tmaxit,beta,sigma,gamma,initE,N,tip,dt)
 
 # Vizualizacija
 ## Slika 1
+Izris mreže, kjer barva vozla predstavlja opredeljenost do cepljenja (za cepljenje, proti cepljenju, neodločeni), velikost vozla pa predstavlja število povezav, ki jih ima določen vozel. 
+- za cepljenje: zelena barva 
+- proti cepljenju: rdeča barva
+- neodločeni: oranžna barva
 
 ## Slika 2
+Prikaz deleža vozlov, ki so za cepljenje, proti cepljenju in prikaz deleža vozlov, ki so neopredeljeni. 
 
 ## Slika 3
+Spreminjanje števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. 
+
+## Slika 4
+Animacija spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa. 
+
+## Slika 5
+Porazdelitev števila povezav. x os prikazuje število povezav, y os pa število vozlov, ki jim pripada določeno število povezav.
+
+## Slika 6
+Agregacija podatkov. Po več ponovitvah izris povprečnega spreminjanja števila dovzetnih (S), izpostavljenih (E), okuženih (I) in ozdravljenih/odpornih (R) vozlov v odvisnosti od časa ter izris območja, znotraj katerega se nahajajo omenjene vrednosti z 95% zagotovostjo.
